@@ -170,6 +170,8 @@ Testes executados no `cmd`, na pasta do projeto, um comando por vez.
 
 ## Atualização dos componentes
 
+As versões abaixo identificam as imagens Docker de cada componente. O Python 3.12 e o Node 18 do projeto original são mantidos.
+
 Cada componente tem sua versão no arquivo **`.env`**. Atualizar é só trocar a versão e recriar o serviço; o Compose recria apenas o que mudou.
 
 ```env
